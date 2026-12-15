@@ -1,6 +1,6 @@
 # SNTIQ Tools
 
-> The current Rust source of Kerf, Taper, Chamfer and Lathe is in [SNTIQ-Team/legal](https://github.com/SNTIQ-Team/legal). This repository holds the standalone web interface. It can lag behind sntiq.com.
+> The current Rust source of each tool is in its own repository: [kerf](https://github.com/SNTIQ-Team/kerf), [taper](https://github.com/SNTIQ-Team/taper), [chamfer](https://github.com/SNTIQ-Team/chamfer), [lathe](https://github.com/SNTIQ-Team/lathe). This repository holds the standalone web interface. It can lag behind sntiq.com.
 
 Use Kerf, Taper, Chamfer, and Lathe in one web application for legal research, authority lookup, and paperwork.
 
